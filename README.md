@@ -125,6 +125,17 @@ and service channels.
   recorded a satisfaction rate of 71.16%.
 - Telephone and WhatsApp responsiveness emerged
   as priorities for further operational review.
+  
+## Source Code & Reproducibility
+
+| Resource | Description |
+|---|---|
+| [Analysis Notebook](BASIRAH_Data_Analysis.ipynb) | Python code, analytical workflow, visualizations, and saved results |
+| [Requirements](requirements.txt) | Python libraries used in the analysis |
+| [Dashboard Source Code](index.html) | Interactive dashboard implementation |
+
+The original dataset is not included in this public repository.
+Reproducing the analysis requires authorized access to the source data.
 
 ## Interactive Dashboard
 
